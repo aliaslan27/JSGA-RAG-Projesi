@@ -1,0 +1,32 @@
+# ===== MBU2 Proje: Jandarma & Sahil Güvenlik Mevzuat Asistanı =====
+# Veriden Bilgiye, Bilgiden Zekaya Pipeline
+
+# --- Data Ingestion ---
+beautifulsoup4==4.12.3
+requests==2.31.0
+PyMuPDF==1.24.3
+pytesseract==0.3.10
+Pillow==10.3.0
+
+# --- Data Quality & ETL ---
+pandas==2.2.2
+
+# --- NLP & Semantic Enrichment ---
+spacy==3.7.5
+
+# --- Knowledge Graph ---
+rdflib==7.0.0
+
+# --- Vector DB & Embeddings ---
+sentence-transformers==3.0.1
+chromadb==0.5.0
+
+# --- Generation (Gemini) ---
+google-generativeai==0.7.2
+
+# --- Web UI ---
+streamlit==1.35.0
+
+# --- Visualization ---
+plotly==5.22.0
+pyvis==0.3.2
